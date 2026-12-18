@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: "If you use this list, please cite it as below. Se você usar esta lista, cite conforme abaixo."
+type: dataset
+title: "obrigacoes-legais-site-lgpd-ecommerce: obrigações legais do site de uma empresa brasileira (LGPD, cookies, comércio eletrônico, CDC, acessibilidade, Marco Civil e SAC)"
+abstract: "Legal requirements for the website of a Brazilian company, from 14 federal norms: e-commerce decree 7,962/2013 (CNPJ, address, customer service, withdrawal), Consumer Protection Code (offer, advertising, 7-day withdrawal, credit), price display law, LGPD with ANPD resolutions and cookie guidance (privacy notice, data protection officer, consent), Brazilian Inclusion Law art. 63 (accessibility), Marco Civil da Internet (access logs), SAC decree 13,135/2026 and the Access to Information Law. Each requirement has article, official link, audience and what to have on the site. Not legal advice. Curated by Lucas Ferraz."
+version: 1.0.0
+date-released: 2026-12-18
+authors:
+  - family-names: Ferraz
+    given-names: Lucas
+    orcid: "https://orcid.org/0009-0004-1265-7226"
+    website: "https://lucasferraz.com"
+license: CC-BY-4.0
+repository-code: "https://github.com/LucasFerrazSEO/obrigacoes-legais-site-lgpd-ecommerce"
+url: "https://lucasferraz.com"
+keywords:
+  - lgpd
+  - privacy-policy
+  - cookie-consent
+  - e-commerce
+  - comercio-eletronico
+  - decreto-7962
+  - codigo-de-defesa-do-consumidor
+  - direito-de-arrependimento
+  - acessibilidade
+  - web-accessibility
+  - marco-civil-da-internet
+  - compliance
+  - website-checklist
+  - seo
+  - brazil
+  - dataset
+  - awesome-list

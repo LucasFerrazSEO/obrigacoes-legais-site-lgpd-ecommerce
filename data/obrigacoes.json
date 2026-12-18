@@ -1,0 +1,937 @@
+{
+  "checked": "2026-12-18",
+  "audiences": {
+    "all_sites": {
+      "label": {"en": "Every site", "pt": "Todo site", "es": "Todo sitio"},
+      "description": {
+        "en": "any website kept by a company with headquarters or commercial representation in Brazil.",
+        "pt": "qualquer site mantido por empresa com sede ou representação comercial no Brasil.",
+        "es": "cualquier sitio mantenido por una empresa con sede o representación comercial en Brasil."
+      }
+    },
+    "consumer_sales": {
+      "label": {"en": "Sells online", "pt": "Vende online", "es": "Vende en línea"},
+      "description": {
+        "en": "online stores and any site used to offer or close a consumer contract (product or service) by electronic means.",
+        "pt": "loja virtual e qualquer site usado para oferta ou conclusão de contrato de consumo (produto ou serviço) por meio eletrônico.",
+        "es": "tiendas en línea y cualquier sitio usado para ofrecer o cerrar un contrato de consumo (producto o servicio) por medios electrónicos."
+      }
+    },
+    "personal_data": {
+      "label": {"en": "Collects data", "pt": "Coleta dado", "es": "Recoge datos"},
+      "description": {
+        "en": "sites that process personal data: contact or quote forms, newsletter, account, analytics or advertising cookies, chat.",
+        "pt": "sites que tratam dado pessoal: formulário de contato ou orçamento, newsletter, cadastro, cookies de análise ou de publicidade, chat.",
+        "es": "sitios que tratan datos personales: formulario de contacto o presupuesto, boletín, registro, cookies de análisis o de publicidad, chat."
+      }
+    },
+    "online_service": {
+      "label": {"en": "Online service", "pt": "Serviço online", "es": "Servicio en línea"},
+      "description": {
+        "en": "companies that run an internet application in an organized, professional way with economic purposes (Marco Civil art. 15). Reading of this list: sites with accounts, login, a members area or a service used online.",
+        "pt": "empresa que mantém aplicação de internet de forma organizada, profissional e com fins econômicos (Marco Civil, art. 15). Leitura desta lista: site com conta, login, área de membros ou serviço usado online.",
+        "es": "empresas que mantienen una aplicación de internet de forma organizada, profesional y con fines económicos (Marco Civil, art. 15). Lectura de esta lista: sitios con cuenta, inicio de sesión, área de miembros o servicio usado en línea."
+      }
+    },
+    "regulated_sac": {
+      "label": {"en": "Federal SAC", "pt": "SAC federal", "es": "SAC federal"},
+      "description": {
+        "en": "suppliers regulated by the federal Executive that meet the criteria of their regulator, and suppliers of financial, payment or credit services through digital means under Central Bank regulation or supervision (Decree 13,135/2026).",
+        "pt": "fornecedor regulado pelo Poder Executivo federal que se enquadra nos critérios do seu regulador e fornecedor de serviço financeiro, de pagamento ou de crédito por meio digital sob regulação ou supervisão do Banco Central (Decreto 13.135/2026).",
+        "es": "proveedores regulados por el Poder Ejecutivo federal que cumplen los criterios de su regulador y proveedores de servicios financieros, de pago o de crédito por medios digitales bajo regulación o supervisión del Banco Central (Decreto 13.135/2026)."
+      }
+    },
+    "public_sector": {
+      "label": {"en": "Public sector", "pt": "Setor público", "es": "Sector público"},
+      "description": {
+        "en": "sites of public bodies and entities.",
+        "pt": "sites de órgãos e entidades públicas.",
+        "es": "sitios de órganos y entidades públicas."
+      }
+    }
+  },
+  "norms": [
+    {
+      "id": "decreto-7962-2013",
+      "short": "Decreto 7.962/2013",
+      "kind": "decree",
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2013/decreto/d7962.htm",
+      "checked": "2026-12-18",
+      "title": {
+        "en": "E-commerce decree: identification, offer, easy customer service and right of withdrawal",
+        "pt": "Decreto do comércio eletrônico: identificação, oferta, atendimento facilitado e arrependimento",
+        "es": "Decreto del comercio electrónico: identificación, oferta, atención facilitada y desistimiento"
+      },
+      "scope": {
+        "en": "regulates the Consumer Protection Code for contracts made online. Art. 2 applies to websites or other electronic means used to offer or close a consumer contract, which covers online stores and also services sold online.",
+        "pt": "regulamenta o CDC na contratação no comércio eletrônico. O art. 2º vale para sítios ou demais meios eletrônicos usados para oferta ou conclusão de contrato de consumo, o que inclui loja virtual e também serviço vendido online.",
+        "es": "reglamenta el Código de Defensa del Consumidor en la contratación por comercio electrónico. El art. 2 vale para sitios u otros medios electrónicos usados para ofrecer o cerrar un contrato de consumo, lo que incluye tiendas en línea y también servicios vendidos en línea."
+      }
+    },
+    {
+      "id": "cdc",
+      "short": "Lei 8.078/1990 (CDC)",
+      "kind": "law",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm",
+      "checked": "2026-12-18",
+      "title": {
+        "en": "Consumer Protection Code: offer, advertising, withdrawal and credit",
+        "pt": "Código de Defesa do Consumidor: oferta, publicidade, arrependimento e crédito",
+        "es": "Código de Defensa del Consumidor: oferta, publicidad, desistimiento y crédito"
+      },
+      "scope": {
+        "en": "the general consumer law. The articles below are the ones that change what a website shows: information in the offer, binding offer, misleading advertising, the 7-day withdrawal for purchases made outside the store and the information required when credit or payment in installments is offered.",
+        "pt": "lei geral do consumidor. Os artigos abaixo são os que mudam o que o site mostra: informação da oferta, oferta que obriga, publicidade enganosa, arrependimento de 7 dias na compra fora do estabelecimento e as informações exigidas na oferta de crédito ou de venda a prazo.",
+        "es": "ley general del consumidor. Los artículos de abajo son los que cambian lo que muestra el sitio: información de la oferta, oferta vinculante, publicidad engañosa, desistimiento de 7 días en la compra fuera del establecimiento y la información exigida en la oferta de crédito o de venta a plazos."
+      },
+      "caveat": {
+        "en": "Art. 49 does not mention the internet. It applies to any contract made outside the commercial establishment, and Decree 7,962/2013 (art. 5) sets how the right is exercised online. The bill that would add an e-commerce chapter to the Code (PL 3,514/2015) is not in the consolidated text read on the check date.",
+        "pt": "O art. 49 não cita a internet. Ele vale para a contratação fora do estabelecimento comercial, e o Decreto 7.962/2013 (art. 5º) define como o direito é exercido online. O projeto que incluiria um capítulo de comércio eletrônico no Código (PL 3.514/2015) não consta no texto compilado lido na data da conferência.",
+        "es": "El art. 49 no menciona internet. Vale para la contratación fuera del establecimiento comercial, y el Decreto 7.962/2013 (art. 5) define cómo se ejerce el derecho en línea. El proyecto que incluiría un capítulo de comercio electrónico en el Código (PL 3.514/2015) no consta en el texto consolidado leído en la fecha de la verificación."
+      }
+    },
+    {
+      "id": "lei-10962-2004",
+      "short": "Lei 10.962/2004",
+      "kind": "law",
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2004/lei/l10.962.htm",
+      "checked": "2026-12-18",
+      "title": {
+        "en": "Price display law, with the e-commerce rule added by Law 13,543/2017",
+        "pt": "Lei da afixação de preços, com a regra do comércio eletrônico incluída pela Lei 13.543/2017",
+        "es": "Ley de exhibición de precios, con la regla del comercio electrónico incluida por la Ley 13.543/2017"
+      },
+      "scope": {
+        "en": "sets how retail prices are shown to consumers. Art. 2, III deals with e-commerce and art. 5-A with discounts by payment term or method.",
+        "pt": "define como o preço é informado ao consumidor no varejo. O art. 2º, III trata do comércio eletrônico e o art. 5º-A dos descontos por prazo ou meio de pagamento.",
+        "es": "define cómo se informa el precio al consumidor en el comercio minorista. El art. 2, III trata del comercio electrónico y el art. 5-A de los descuentos por plazo o medio de pago."
+      },
+      "caveat": {
+        "en": "The law says the font size cannot be smaller than twelve and does not name the unit. It also does not say whether a company that does not publish prices (quote-based services) must publish them.",
+        "pt": "A lei diz que a fonte não pode ser inferior a doze e não diz a unidade. Também não diz se a empresa que não publica preço (serviço por orçamento) é obrigada a publicar.",
+        "es": "La ley dice que la fuente no puede ser inferior a doce y no indica la unidad. Tampoco dice si una empresa que no publica precios (servicio por presupuesto) está obligada a publicarlos."
+      }
+    },
+    {
+      "id": "decreto-5903-2006",
+      "short": "Decreto 5.903/2006",
+      "kind": "decree",
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2006/decreto/d5903.htm",
+      "checked": "2026-12-18",
+      "title": {
+        "en": "Regulation of the price display law, extended to e-commerce",
+        "pt": "Regulamento da lei de preços, estendido ao comércio eletrônico",
+        "es": "Reglamento de la ley de precios, extendido al comercio electrónico"
+      },
+      "scope": {
+        "en": "art. 10, sole paragraph (added by Decree 7,962/2013) makes arts. 2, 3 and 9 apply to e-commerce: clear and legible price information, the cash price with the terms of any installment plan, and a list of practices that count as an infringement.",
+        "pt": "o art. 10, parágrafo único (incluído pelo Decreto 7.962/2013) faz os arts. 2º, 3º e 9º valerem no comércio eletrônico: informação de preço clara e legível, preço à vista com as condições de eventual parcelamento e a lista de práticas que contam como infração.",
+        "es": "el art. 10, párrafo único (incluido por el Decreto 7.962/2013) hace que los arts. 2, 3 y 9 valgan en el comercio electrónico: información de precio clara y legible, precio al contado con las condiciones de un eventual pago a plazos y la lista de prácticas que cuentan como infracción."
+      }
+    },
+    {
+      "id": "lgpd",
+      "short": "Lei 13.709/2018 (LGPD)",
+      "kind": "law",
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm",
+      "checked": "2026-12-18",
+      "title": {
+        "en": "Brazilian General Data Protection Law",
+        "pt": "Lei Geral de Proteção de Dados Pessoais",
+        "es": "Ley General de Protección de Datos Personales de Brasil"
+      },
+      "scope": {
+        "en": "applies to anyone who processes personal data, including through a website. It does not use the expression privacy policy, but art. 9 requires the information that such a page usually holds, in an easy-to-access, clear and conspicuous way.",
+        "pt": "vale para quem trata dado pessoal, inclusive pelo site. A lei não usa a expressão política de privacidade, mas o art. 9º exige as informações que essa página costuma reunir, com acesso facilitado, de forma clara, adequada e ostensiva.",
+        "es": "vale para quien trata datos personales, también a través del sitio. La ley no usa la expresión política de privacidad, pero el art. 9 exige la información que esa página suele reunir, con acceso facilitado, de forma clara, adecuada y ostensiva."
+      },
+      "caveat": {
+        "en": "Law 15,352/2026 gave a new wording to the definition of the data protection officer (encarregado) in art. 5, VIII. The duty to publish the officer's identity and contact (art. 41) is unchanged in the consolidated text.",
+        "pt": "A Lei 15.352/2026 deu nova redação à definição de encarregado no art. 5º, VIII. O dever de divulgar identidade e contato do encarregado (art. 41) segue igual no texto compilado.",
+        "es": "La Ley 15.352/2026 dio nueva redacción a la definición de encargado (encarregado) en el art. 5, VIII. El deber de divulgar la identidad y el contacto del encargado (art. 41) sigue igual en el texto consolidado."
+      }
+    },
+    {
+      "id": "anpd-res-2-2022",
+      "short": "Resolução CD/ANPD 2/2022",
+      "kind": "resolution",
+      "url": "https://www.gov.br/anpd/pt-br/acesso-a-informacao/institucional/atos-normativos/regulamentacoes_anpd/resolucao-cd-anpd-no-2-de-27-de-janeiro-de-2022",
+      "checked": "2026-12-18",
+      "title": {
+        "en": "LGPD rules for small processing agents (micro and small companies, MEI and startups)",
+        "pt": "Regras da LGPD para agentes de tratamento de pequeno porte (ME, EPP, MEI e startups)",
+        "es": "Reglas de la LGPD para agentes de tratamiento de pequeño porte (micro y pequeñas empresas, MEI y startups)"
+      },
+      "scope": {
+        "en": "eases some LGPD duties for small agents. Art. 11 exempts them from appointing a data protection officer, as long as they keep a communication channel with data subjects. Art. 3 lists who does not benefit, such as high-risk processing and revenue above the small company limit.",
+        "pt": "flexibiliza deveres da LGPD para agentes de pequeno porte. O art. 11 dispensa a indicação de encarregado, desde que haja canal de comunicação com o titular. O art. 3º lista quem não se beneficia, como tratamento de alto risco e receita acima do limite da EPP.",
+        "es": "flexibiliza deberes de la LGPD para agentes de pequeño porte. El art. 11 los exime de designar encargado, siempre que haya un canal de comunicación con el titular. El art. 3 enumera quién no se beneficia, como el tratamiento de alto riesgo y los ingresos por encima del límite de la pequeña empresa."
+      },
+      "caveat": {
+        "en": "The ANPD lists this resolution as in force with changes made by Resolution CD/ANPD 15/2024. Read the consolidated text on the ANPD page before relying on any article.",
+        "pt": "A ANPD lista esta resolução como vigente com alterações da Resolução CD/ANPD 15/2024. Leia o texto atualizado na página da ANPD antes de se apoiar em qualquer artigo.",
+        "es": "La ANPD indica que esta resolución está vigente con cambios de la Resolución CD/ANPD 15/2024. Lea el texto actualizado en la página de la ANPD antes de apoyarse en cualquier artículo."
+      }
+    },
+    {
+      "id": "anpd-res-18-2024",
+      "short": "Resolução CD/ANPD 18/2024",
+      "kind": "resolution",
+      "url": "https://www.gov.br/anpd/pt-br/acesso-a-informacao/institucional/atos-normativos/regulamentacoes_anpd",
+      "checked": "2026-12-18",
+      "title": {
+        "en": "Regulation on the role of the data protection officer (encarregado)",
+        "pt": "Regulamento sobre a atuação do encarregado pelo tratamento de dados pessoais",
+        "es": "Reglamento sobre la actuación del encargado del tratamiento de datos personales"
+      },
+      "scope": {
+        "en": "published on 16 July 2024 and listed as in force by the ANPD. Arts. 8 and 9 say how and where the officer's identity and contact are published on the website.",
+        "pt": "publicada em 16/07/2024 e listada como vigente pela ANPD. Os arts. 8º e 9º dizem como e onde a identidade e o contato do encarregado são divulgados no site.",
+        "es": "publicada el 16/07/2024 e indicada como vigente por la ANPD. Los arts. 8 y 9 dicen cómo y dónde se divulgan la identidad y el contacto del encargado en el sitio."
+      },
+      "caveat": {
+        "en": "The link goes to the ANPD list of regulations, which links the text published in the Diário Oficial da União.",
+        "pt": "O link leva à lista de regulamentações da ANPD, que aponta o texto publicado no Diário Oficial da União.",
+        "es": "El enlace lleva a la lista de reglamentaciones de la ANPD, que apunta al texto publicado en el Diário Oficial da União."
+      }
+    },
+    {
+      "id": "anpd-guia-cookies",
+      "short": "Guia de cookies da ANPD (2022)",
+      "kind": "guidance",
+      "url": "https://www.gov.br/anpd/pt-br/centrais-de-conteudo/materiais-educativos-e-publicacoes/guia-orientativo-cookies-e-protecao-de-dados-pessoais.pdf",
+      "checked": "2026-12-18",
+      "title": {
+        "en": "ANPD guidance on cookies and personal data protection",
+        "pt": "Guia orientativo Cookies e proteção de dados pessoais, da ANPD",
+        "es": "Guía orientativa de la ANPD sobre cookies y protección de datos personales"
+      },
+      "scope": {
+        "en": "version 1.0, October 2022. It is guidance with non-exhaustive good practices, not a law: what binds is the LGPD. It is the official reference for cookie banners in Brazil.",
+        "pt": "versão 1.0, outubro de 2022. É guia, com boas práticas não exaustivas, e não lei: quem obriga é a LGPD. É a referência oficial para banner de cookies no Brasil.",
+        "es": "versión 1.0, octubre de 2022. Es una guía con buenas prácticas no exhaustivas y no una ley: lo que obliga es la LGPD. Es la referencia oficial para el banner de cookies en Brasil."
+      }
+    },
+    {
+      "id": "lbi",
+      "short": "Lei 13.146/2015 (LBI)",
+      "kind": "law",
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13146.htm",
+      "checked": "2026-12-18",
+      "learn_more": "https://lucasferrazseo.com/blog/sites-para-empresas/acessibilidade-em-sites/",
+      "title": {
+        "en": "Brazilian Inclusion Law (Statute of Persons with Disabilities)",
+        "pt": "Lei Brasileira de Inclusão da Pessoa com Deficiência",
+        "es": "Ley Brasileña de Inclusión de la Persona con Discapacidad"
+      },
+      "scope": {
+        "en": "art. 63 makes accessibility mandatory on websites kept by companies with headquarters or commercial representation in Brazil and by government bodies, with no cut by company size in the text.",
+        "pt": "o art. 63 torna obrigatória a acessibilidade nos sites mantidos por empresas com sede ou representação comercial no País e por órgãos de governo, sem corte por porte no texto.",
+        "es": "el art. 63 hace obligatoria la accesibilidad en los sitios mantenidos por empresas con sede o representación comercial en Brasil y por órganos de gobierno, sin corte por tamaño en el texto."
+      },
+      "caveat": {
+        "en": "The law refers to the accessibility practices and guidelines adopted internationally and does not name WCAG. Reading WCAG as that reference is common practice, not the text of the law. No regulation specific to art. 63 was found.",
+        "pt": "A lei fala em melhores práticas e diretrizes de acessibilidade adotadas internacionalmente e não cita a WCAG. Ler a WCAG como essa referência é prática corrente, não texto da lei. Não foi localizado regulamento específico do art. 63.",
+        "es": "La ley habla de las mejores prácticas y directrices de accesibilidad adoptadas internacionalmente y no menciona las WCAG. Leer las WCAG como esa referencia es práctica habitual, no texto de la ley. No se encontró reglamento específico del art. 63."
+      }
+    },
+    {
+      "id": "marco-civil",
+      "short": "Lei 12.965/2014 (Marco Civil da Internet)",
+      "kind": "law",
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2014/lei/l12965.htm",
+      "checked": "2026-12-18",
+      "title": {
+        "en": "Brazilian Civil Rights Framework for the Internet",
+        "pt": "Marco Civil da Internet",
+        "es": "Marco Civil de Internet de Brasil"
+      },
+      "scope": {
+        "en": "sets users' rights (art. 7) and the duty of application providers to keep access logs (art. 15).",
+        "pt": "define direitos do usuário (art. 7º) e o dever do provedor de aplicações de guardar registros de acesso (art. 15).",
+        "es": "define los derechos del usuario (art. 7) y el deber del proveedor de aplicaciones de guardar los registros de acceso (art. 15)."
+      },
+      "caveat": {
+        "en": "Art. 15 does not mention login or members areas. Its test is a legal entity running an internet application in an organized, professional way with economic purposes. Whether a simple institutional site meets that test is a matter of interpretation; the audience used here is this list's reading.",
+        "pt": "O art. 15 não fala em login nem em área de membros. O critério é a pessoa jurídica que exerce a atividade de provedor de aplicações de forma organizada, profissional e com fins econômicos. Se um site institucional simples se enquadra é questão de interpretação; o público usado aqui é leitura desta lista.",
+        "es": "El art. 15 no habla de inicio de sesión ni de área de miembros. El criterio es la persona jurídica que ejerce la actividad de proveedor de aplicaciones de forma organizada, profesional y con fines económicos. Si un sitio institucional simple encaja es cuestión de interpretación; el público usado aquí es lectura de esta lista."
+      }
+    },
+    {
+      "id": "decreto-8771-2016",
+      "short": "Decreto 8.771/2016",
+      "kind": "decree",
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2016/decreto/d8771.htm",
+      "checked": "2026-12-18",
+      "title": {
+        "en": "Regulation of the Marco Civil: security standards for logs and personal data",
+        "pt": "Regulamento do Marco Civil: padrões de segurança de registros e dados pessoais",
+        "es": "Reglamento del Marco Civil: estándares de seguridad de registros y datos personales"
+      },
+      "scope": {
+        "en": "art. 13 sets security standards for providers that keep logs and personal data (strict access control, authentication, access inventory, encryption or equivalent) and art. 16 asks for those standards to be published, preferably on the website.",
+        "pt": "o art. 13 define padrões de segurança para o provedor que guarda registros e dados pessoais (controle estrito de acesso, autenticação, inventário de acessos, criptografia ou equivalente) e o art. 16 pede a divulgação desses padrões, preferencialmente no site.",
+        "es": "el art. 13 define estándares de seguridad para el proveedor que guarda registros y datos personales (control estricto de acceso, autenticación, inventario de accesos, cifrado o equivalente) y el art. 16 pide divulgar esos estándares, preferentemente en el sitio."
+      }
+    },
+    {
+      "id": "decreto-13135-2026",
+      "short": "Decreto 13.135/2026 (SAC)",
+      "kind": "decree",
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d13135.htm",
+      "checked": "2026-12-18",
+      "title": {
+        "en": "Customer service (SAC) rules, which replaced Decree 11,034/2022",
+        "pt": "Regras do Serviço de Atendimento ao Consumidor (SAC), no lugar do Decreto 11.034/2022",
+        "es": "Reglas del Servicio de Atención al Consumidor (SAC), en lugar del Decreto 11.034/2022"
+      },
+      "scope": {
+        "en": "decree of 9 October 2026, published in the Diário Oficial da União on 13 October 2026 and in force 20 days after publication. Art. 24 revokes Decree 11,034/2022. It does not apply to every company: only to the suppliers in its art. 1, sole paragraph.",
+        "pt": "decreto de 9/10/2026, publicado no Diário Oficial da União de 13/10/2026 e em vigor vinte dias depois da publicação. O art. 24 revoga o Decreto 11.034/2022. Não vale para toda empresa: só para os fornecedores do art. 1º, parágrafo único.",
+        "es": "decreto del 9/10/2026, publicado en el Diário Oficial da União del 13/10/2026 y vigente veinte días después de la publicación. El art. 24 deroga el Decreto 11.034/2022. No vale para toda empresa: solo para los proveedores del art. 1, párrafo único."
+      },
+      "caveat": {
+        "en": "The decree does not list sectors. Whether a supplier is covered depends on the criteria set by its regulator (for example telecom, energy, health plans or aviation agencies) or on Central Bank supervision.",
+        "pt": "O decreto não lista setores. Se um fornecedor está sujeito depende dos critérios do seu regulador (por exemplo, as agências de telecomunicações, energia, saúde suplementar ou aviação) ou da supervisão do Banco Central.",
+        "es": "El decreto no enumera sectores. Si un proveedor está sujeto depende de los criterios de su regulador (por ejemplo, las agencias de telecomunicaciones, energía, salud suplementaria o aviación) o de la supervisión del Banco Central."
+      }
+    },
+    {
+      "id": "lai",
+      "short": "Lei 12.527/2011 (LAI)",
+      "kind": "law",
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2011/lei/l12527.htm",
+      "checked": "2026-12-18",
+      "title": {
+        "en": "Access to Information Law",
+        "pt": "Lei de Acesso à Informação",
+        "es": "Ley de Acceso a la Información"
+      },
+      "scope": {
+        "en": "art. 8 makes it mandatory for public bodies and entities to publish information on official websites and lists what those sites must have. Municipalities with up to 10,000 inhabitants are exempt from the online publication of § 2, except for real-time budget execution data.",
+        "pt": "o art. 8º obriga órgãos e entidades públicas a divulgar informações em sítios oficiais e lista o que esses sites devem ter. Municípios com até 10.000 habitantes ficam dispensados da divulgação na internet do § 2º, mantida a divulgação em tempo real da execução orçamentária e financeira.",
+        "es": "el art. 8 obliga a los órganos y entidades públicas a divulgar información en sitios oficiales y enumera lo que esos sitios deben tener. Los municipios con hasta 10.000 habitantes quedan eximidos de la divulgación en internet del § 2, salvo la divulgación en tiempo real de la ejecución presupuestaria y financiera."
+      }
+    },
+    {
+      "id": "decreto-5296-2004",
+      "short": "Decreto 5.296/2004",
+      "kind": "decree",
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2004/decreto/d5296.htm",
+      "checked": "2026-12-18",
+      "title": {
+        "en": "Accessibility decree: websites of the public administration",
+        "pt": "Decreto de acessibilidade: portais e sites da administração pública",
+        "es": "Decreto de accesibilidad: portales y sitios de la administración pública"
+      },
+      "scope": {
+        "en": "art. 47 makes accessibility mandatory on portals and websites of the public administration and asks for the accessibility symbol on their entry pages. The 2004 text mentions only visual disability; the Inclusion Law (art. 63) is broader.",
+        "pt": "o art. 47 torna obrigatória a acessibilidade nos portais e sites da administração pública e pede o símbolo de acessibilidade nas páginas de entrada. O texto de 2004 cita só a deficiência visual; a LBI (art. 63) é mais ampla.",
+        "es": "el art. 47 hace obligatoria la accesibilidad en los portales y sitios de la administración pública y pide el símbolo de accesibilidad en las páginas de entrada. El texto de 2004 menciona solo la discapacidad visual; la LBI (art. 63) es más amplia."
+      }
+    }
+  ],
+  "requirements": [
+    {
+      "id": "identificacao-cnpj",
+      "norm": "decreto-7962-2013",
+      "article": "art. 2º, I",
+      "applies_to": ["consumer_sales"],
+      "checked": "2026-12-18",
+      "title": {"en": "Company name and CNPJ", "pt": "Nome empresarial e CNPJ", "es": "Razón social y CNPJ"},
+      "on_site": {
+        "en": "Legal company name and CNPJ (or CPF, for an individual seller) in a prominent, easy-to-see place, usually the footer of every page.",
+        "pt": "Nome empresarial e CNPJ (ou CPF, se o vendedor for pessoa física) em local de destaque e de fácil visualização, em geral no rodapé de todas as páginas.",
+        "es": "Razón social y CNPJ (o CPF, si el vendedor es persona física) en un lugar destacado y de fácil visualización, en general en el pie de todas las páginas."
+      }
+    },
+    {
+      "id": "endereco-contato",
+      "norm": "decreto-7962-2013",
+      "article": "art. 2º, II",
+      "applies_to": ["consumer_sales"],
+      "checked": "2026-12-18",
+      "title": {"en": "Physical and electronic address", "pt": "Endereço físico e eletrônico", "es": "Dirección física y electrónica"},
+      "on_site": {
+        "en": "Physical address, e-mail and the other information needed to locate and contact the company, in the same prominent place.",
+        "pt": "Endereço físico, e-mail e demais informações para localizar e contatar a empresa, no mesmo local de destaque.",
+        "es": "Dirección física, correo electrónico y demás datos para localizar y contactar a la empresa, en el mismo lugar destacado."
+      }
+    },
+    {
+      "id": "caracteristicas-produto",
+      "norm": "decreto-7962-2013",
+      "article": "art. 2º, III",
+      "applies_to": ["consumer_sales"],
+      "checked": "2026-12-18",
+      "title": {"en": "Essential features and risks", "pt": "Características essenciais e riscos", "es": "Características esenciales y riesgos"},
+      "on_site": {
+        "en": "Essential features of the product or service on its page, including risks to health and safety.",
+        "pt": "Características essenciais do produto ou serviço na página dele, incluídos os riscos à saúde e à segurança.",
+        "es": "Características esenciales del producto o servicio en su página, incluidos los riesgos para la salud y la seguridad."
+      }
+    },
+    {
+      "id": "preco-despesas",
+      "norm": "decreto-7962-2013",
+      "article": "art. 2º, IV",
+      "applies_to": ["consumer_sales"],
+      "checked": "2026-12-18",
+      "title": {"en": "Extra costs in the price", "pt": "Despesas adicionais no preço", "es": "Gastos adicionales en el precio"},
+      "on_site": {
+        "en": "Price with any additional or accessory costs shown separately, such as delivery and insurance, before the purchase is closed.",
+        "pt": "Preço com a discriminação de despesas adicionais ou acessórias, como entrega e seguro, antes de fechar a compra.",
+        "es": "Precio con el detalle de los gastos adicionales o accesorios, como envío y seguro, antes de cerrar la compra."
+      }
+    },
+    {
+      "id": "condicoes-oferta",
+      "norm": "decreto-7962-2013",
+      "article": "art. 2º, V e VI",
+      "applies_to": ["consumer_sales"],
+      "checked": "2026-12-18",
+      "title": {"en": "Full terms and restrictions of the offer", "pt": "Condições e restrições da oferta", "es": "Condiciones y restricciones de la oferta"},
+      "on_site": {
+        "en": "Payment methods, availability, delivery or service terms and deadlines, and any restriction on the offer, in a clear and conspicuous way.",
+        "pt": "Modalidades de pagamento, disponibilidade, forma e prazo da entrega ou da execução do serviço e qualquer restrição à oferta, de forma clara e ostensiva.",
+        "es": "Formas de pago, disponibilidad, forma y plazo de la entrega o de la ejecución del servicio y cualquier restricción a la oferta, de forma clara y ostensible."
+      }
+    },
+    {
+      "id": "compra-coletiva",
+      "norm": "decreto-7962-2013",
+      "article": "art. 3º",
+      "applies_to": ["consumer_sales"],
+      "checked": "2026-12-18",
+      "title": {"en": "Group buying offers", "pt": "Compra coletiva", "es": "Compras colectivas"},
+      "on_site": {
+        "en": "In group buying or similar offers, also the minimum number of buyers, the deadline to use the offer and the identification of both the site operator and the supplier of the product or service.",
+        "pt": "Em compra coletiva ou modalidade análoga, também a quantidade mínima de consumidores, o prazo para usar a oferta e a identificação do responsável pelo site e do fornecedor do produto ou serviço.",
+        "es": "En compras colectivas o modalidades análogas, también la cantidad mínima de consumidores, el plazo para usar la oferta y la identificación del responsable del sitio y del proveedor del producto o servicio."
+      }
+    },
+    {
+      "id": "resumo-contrato",
+      "norm": "decreto-7962-2013",
+      "article": "art. 4º, I e IV",
+      "applies_to": ["consumer_sales"],
+      "checked": "2026-12-18",
+      "title": {"en": "Contract summary and copy", "pt": "Sumário e cópia do contrato", "es": "Resumen y copia del contrato"},
+      "on_site": {
+        "en": "A summary of the contract before the purchase, highlighting clauses that limit rights, and the full contract available right after the purchase in a format that can be saved and reproduced.",
+        "pt": "Sumário do contrato antes da contratação, com ênfase nas cláusulas que limitam direitos, e o contrato disponível logo após a compra em meio que permita conservar e reproduzir.",
+        "es": "Un resumen del contrato antes de la contratación, con énfasis en las cláusulas que limitan derechos, y el contrato disponible justo después de la compra en un medio que permita conservarlo y reproducirlo."
+      }
+    },
+    {
+      "id": "corrigir-erros-confirmar",
+      "norm": "decreto-7962-2013",
+      "article": "art. 4º, II e III",
+      "applies_to": ["consumer_sales"],
+      "checked": "2026-12-18",
+      "title": {"en": "Error correction and order confirmation", "pt": "Correção de erros e confirmação do pedido", "es": "Corrección de errores y confirmación del pedido"},
+      "on_site": {
+        "en": "Tools to spot and fix input errors before the purchase is finished (cart review, editable fields) and immediate confirmation that the order was received.",
+        "pt": "Ferramentas para identificar e corrigir erros antes de finalizar a contratação (revisão do carrinho, campos editáveis) e confirmação imediata do recebimento do pedido.",
+        "es": "Herramientas para detectar y corregir errores antes de terminar la contratación (revisión del carrito, campos editables) y confirmación inmediata de la recepción del pedido."
+      }
+    },
+    {
+      "id": "atendimento-eletronico",
+      "norm": "decreto-7962-2013",
+      "article": "art. 4º, V e VI, parágrafo único",
+      "applies_to": ["consumer_sales"],
+      "checked": "2026-12-18",
+      "title": {"en": "Online customer service in 5 days", "pt": "Atendimento eletrônico em 5 dias", "es": "Atención electrónica en 5 días"},
+      "on_site": {
+        "en": "An effective online service channel for information, questions, complaints, suspension or cancellation, with immediate confirmation of each request by the same means and an answer within five days.",
+        "pt": "Canal de atendimento em meio eletrônico para informação, dúvida, reclamação, suspensão ou cancelamento, com confirmação imediata de cada demanda pelo mesmo meio e resposta em até cinco dias.",
+        "es": "Un canal de atención electrónico para información, dudas, reclamos, suspensión o cancelación, con confirmación inmediata de cada solicitud por el mismo medio y respuesta en hasta cinco días."
+      }
+    },
+    {
+      "id": "seguranca-pagamento",
+      "norm": "decreto-7962-2013",
+      "article": "art. 4º, VII",
+      "applies_to": ["consumer_sales"],
+      "checked": "2026-12-18",
+      "title": {"en": "Secure payment and data handling", "pt": "Segurança no pagamento e nos dados", "es": "Seguridad en el pago y en los datos"},
+      "on_site": {
+        "en": "Effective security mechanisms for payment and for the consumer's data. In practice: HTTPS on every page and a payment provider that does not expose card data.",
+        "pt": "Mecanismos de segurança eficazes para o pagamento e para o tratamento dos dados do consumidor. Na prática: HTTPS em todas as páginas e meio de pagamento que não exponha dado de cartão.",
+        "es": "Mecanismos de seguridad eficaces para el pago y para el tratamiento de los datos del consumidor. En la práctica: HTTPS en todas las páginas y un medio de pago que no exponga datos de tarjeta."
+      },
+      "caveat": {
+        "en": "HTTPS and the payment provider are this list's reading of the article.",
+        "pt": "HTTPS e meio de pagamento são leitura desta lista sobre o artigo.",
+        "es": "HTTPS y el medio de pago son lectura de esta lista sobre el artículo."
+      }
+    },
+    {
+      "id": "arrependimento-meios",
+      "norm": "decreto-7962-2013",
+      "article": "art. 5º",
+      "applies_to": ["consumer_sales"],
+      "checked": "2026-12-18",
+      "title": {"en": "How to withdraw from the purchase", "pt": "Como exercer o arrependimento", "es": "Cómo ejercer el desistimiento"},
+      "on_site": {
+        "en": "Clear, conspicuous information on how to withdraw; withdrawal possible through the same tool used to buy; immediate confirmation of the request; and notice to the card issuer or payment provider so the charge is not made or is reversed.",
+        "pt": "Informação clara e ostensiva sobre como exercer o arrependimento; arrependimento possível pela mesma ferramenta usada na compra; confirmação imediata do pedido; e comunicação à instituição financeira ou administradora do cartão para não lançar ou estornar a cobrança.",
+        "es": "Información clara y ostensible sobre cómo desistir; desistimiento posible por la misma herramienta usada en la compra; confirmación inmediata de la solicitud; y aviso a la entidad financiera o emisora de la tarjeta para que no se cobre o se reembolse."
+      }
+    },
+    {
+      "id": "oferta-vincula",
+      "norm": "cdc",
+      "article": "arts. 30 e 35",
+      "applies_to": ["all_sites"],
+      "checked": "2026-12-18",
+      "title": {"en": "The offer on the site binds the company", "pt": "A oferta do site obriga a empresa", "es": "La oferta del sitio obliga a la empresa"},
+      "on_site": {
+        "en": "Any sufficiently precise information or advertising on the site becomes part of the contract. Keep prices, deadlines and conditions up to date and remove expired offers.",
+        "pt": "Informação ou publicidade suficientemente precisa no site integra o contrato. Manter preço, prazo e condição atualizados e tirar do ar a oferta vencida.",
+        "es": "Toda información o publicidad suficientemente precisa en el sitio integra el contrato. Mantener precios, plazos y condiciones actualizados y retirar las ofertas vencidas."
+      }
+    },
+    {
+      "id": "informacao-portugues",
+      "norm": "cdc",
+      "article": "art. 31",
+      "applies_to": ["consumer_sales"],
+      "checked": "2026-12-18",
+      "title": {"en": "Offer information in Portuguese", "pt": "Informação da oferta em português", "es": "Información de la oferta en portugués"},
+      "on_site": {
+        "en": "Correct, clear, precise and conspicuous information in Portuguese on features, quantity, composition, price, warranty, expiry date, origin and risks.",
+        "pt": "Informação correta, clara, precisa, ostensiva e em língua portuguesa sobre características, quantidade, composição, preço, garantia, validade, origem e riscos.",
+        "es": "Información correcta, clara, precisa, ostensible y en portugués sobre características, cantidad, composición, precio, garantía, validez, origen y riesgos."
+      }
+    },
+    {
+      "id": "publicidade-enganosa",
+      "norm": "cdc",
+      "article": "arts. 36 e 37",
+      "applies_to": ["all_sites"],
+      "checked": "2026-12-18",
+      "title": {"en": "No misleading or abusive advertising", "pt": "Sem publicidade enganosa ou abusiva", "es": "Sin publicidad engañosa o abusiva"},
+      "on_site": {
+        "en": "No claim that is false or that misleads by omission of an essential fact. Keep the data that backs each claim (numbers, awards, comparisons), because the advertiser must be able to show it.",
+        "pt": "Nenhuma afirmação falsa ou que induza em erro por omitir dado essencial. Guardar os dados que sustentam cada afirmação (números, prêmios, comparações), porque o anunciante precisa poder apresentá-los.",
+        "es": "Ninguna afirmación falsa o que induzca a error por omitir un dato esencial. Guardar los datos que respaldan cada afirmación (cifras, premios, comparaciones), porque el anunciante debe poder presentarlos."
+      }
+    },
+    {
+      "id": "arrependimento-7-dias",
+      "norm": "cdc",
+      "article": "art. 49",
+      "applies_to": ["consumer_sales"],
+      "checked": "2026-12-18",
+      "title": {"en": "7-day right of withdrawal", "pt": "Arrependimento em 7 dias", "es": "Desistimiento en 7 días"},
+      "on_site": {
+        "en": "Page or section on returns and exchanges stating that the consumer may withdraw within 7 days of signing or of receiving the product or service, with immediate refund of any amount paid, adjusted for inflation.",
+        "pt": "Página ou seção de trocas e devoluções dizendo que o consumidor pode desistir em 7 dias da assinatura ou do recebimento do produto ou serviço, com devolução imediata dos valores pagos, atualizados.",
+        "es": "Página o sección de cambios y devoluciones que diga que el consumidor puede desistir en 7 días desde la firma o la recepción del producto o servicio, con devolución inmediata de lo pagado, actualizado."
+      }
+    },
+    {
+      "id": "oferta-credito",
+      "norm": "cdc",
+      "article": "art. 54-B",
+      "applies_to": ["consumer_sales"],
+      "checked": "2026-12-18",
+      "title": {"en": "Credit and installment offers", "pt": "Oferta de crédito e venda a prazo", "es": "Oferta de crédito y venta a plazos"},
+      "on_site": {
+        "en": "When the site offers credit or payment in installments: total effective cost, monthly interest rate and late charges, amount and number of installments, validity of the offer (at least two days), the supplier's name and address including the e-mail, and the right to early payment.",
+        "pt": "Quando o site oferece crédito ou venda a prazo: custo efetivo total, taxa mensal de juros e encargos de atraso, valor e número das prestações, validade da oferta (mínimo de dois dias), nome e endereço do fornecedor, inclusive o eletrônico, e o direito à liquidação antecipada.",
+        "es": "Cuando el sitio ofrece crédito o venta a plazos: costo efectivo total, tasa mensual de interés y cargos por mora, monto y número de cuotas, validez de la oferta (mínimo de dos días), nombre y dirección del proveedor, incluida la electrónica, y el derecho al pago anticipado."
+      }
+    },
+    {
+      "id": "preco-a-vista-fonte-12",
+      "norm": "lei-10962-2004",
+      "article": "art. 2º, III",
+      "applies_to": ["consumer_sales"],
+      "checked": "2026-12-18",
+      "title": {"en": "Cash price next to the product, font 12 or larger", "pt": "Preço à vista junto ao produto, fonte de no mínimo doze", "es": "Precio al contado junto al producto, fuente de al menos doce"},
+      "on_site": {
+        "en": "Cash price shown conspicuously next to the product image or the service description, in easily legible characters with a font size not smaller than twelve.",
+        "pt": "Preço à vista divulgado de forma ostensiva junto à imagem do produto ou à descrição do serviço, em caracteres facilmente legíveis, com fonte não inferior a doze.",
+        "es": "Precio al contado mostrado de forma ostensible junto a la imagen del producto o la descripción del servicio, en caracteres fácilmente legibles, con fuente no inferior a doce."
+      }
+    },
+    {
+      "id": "desconto-pagamento",
+      "norm": "lei-10962-2004",
+      "article": "art. 5º-A",
+      "applies_to": ["consumer_sales"],
+      "checked": "2026-12-18",
+      "title": {"en": "Discounts by payment method or term", "pt": "Desconto por prazo ou meio de pagamento", "es": "Descuento por plazo o medio de pago"},
+      "on_site": {
+        "en": "Any discount given for the payment term or method (for example Pix or cash) shown in a visible place and format.",
+        "pt": "Eventual desconto em função do prazo ou do meio de pagamento (por exemplo, Pix ou à vista) informado em local e formato visíveis.",
+        "es": "Cualquier descuento según el plazo o el medio de pago (por ejemplo, Pix o al contado) informado en un lugar y formato visibles."
+      }
+    },
+    {
+      "id": "preco-parcelado-legivel",
+      "norm": "decreto-5903-2006",
+      "article": "arts. 2º, 3º, 9º e 10, parágrafo único",
+      "applies_to": ["consumer_sales"],
+      "checked": "2026-12-18",
+      "title": {"en": "Legible price and full installment terms", "pt": "Preço legível e parcelamento completo", "es": "Precio legible y condiciones completas de pago a plazos"},
+      "on_site": {
+        "en": "Total cash price; in installment plans, total amount with financing, number, frequency and value of the installments and interest. No font, color or contrast that makes the price hard to read.",
+        "pt": "Preço total à vista; no parcelamento, valor total com financiamento, número, periodicidade e valor das prestações e juros. Nada de fonte, cor ou contraste que dificulte ler o preço.",
+        "es": "Precio total al contado; en el pago a plazos, monto total financiado, número, periodicidad y valor de las cuotas e intereses. Nada de fuente, color o contraste que dificulte leer el precio."
+      }
+    },
+    {
+      "id": "aviso-privacidade",
+      "norm": "lgpd",
+      "article": "arts. 6º, VI e 9º",
+      "applies_to": ["personal_data"],
+      "checked": "2026-12-18",
+      "title": {"en": "Privacy notice", "pt": "Aviso ou política de privacidade", "es": "Aviso o política de privacidad"},
+      "on_site": {
+        "en": "Easy-to-reach page with the purpose of each processing, how and for how long data is kept, who the controller is and how to contact it, data sharing and its purpose, the agents' responsibilities and the data subject's rights under art. 18.",
+        "pt": "Página de fácil acesso com a finalidade de cada tratamento, forma e duração, identificação e contato do controlador, uso compartilhado e sua finalidade, responsabilidades dos agentes e os direitos do titular do art. 18.",
+        "es": "Página de fácil acceso con la finalidad de cada tratamiento, forma y duración, identificación y contacto del responsable, uso compartido y su finalidad, responsabilidades de los agentes y los derechos del titular del art. 18."
+      }
+    },
+    {
+      "id": "base-legal-consentimento",
+      "norm": "lgpd",
+      "article": "arts. 7º e 8º",
+      "applies_to": ["personal_data"],
+      "checked": "2026-12-18",
+      "title": {"en": "Legal basis and consent", "pt": "Base legal e consentimento", "es": "Base legal y consentimiento"},
+      "on_site": {
+        "en": "Each processing on the site needs a legal basis. When it is consent: a specific purpose (generic authorizations are void), a clear act by the user, a highlighted clause if written, and a free, easy way to withdraw it.",
+        "pt": "Cada tratamento no site precisa de base legal. Quando a base é o consentimento: finalidade determinada (autorização genérica é nula), manifestação clara do usuário, cláusula destacada se for por escrito e revogação gratuita e facilitada.",
+        "es": "Cada tratamiento en el sitio necesita una base legal. Cuando es el consentimiento: finalidad determinada (la autorización genérica es nula), manifestación clara del usuario, cláusula destacada si es por escrito y revocación gratuita y facilitada."
+      }
+    },
+    {
+      "id": "direitos-titular",
+      "norm": "lgpd",
+      "article": "art. 18",
+      "applies_to": ["personal_data"],
+      "checked": "2026-12-18",
+      "title": {"en": "Data subject rights request", "pt": "Pedido de direitos do titular", "es": "Solicitud de derechos del titular"},
+      "on_site": {
+        "en": "A way for the data subject to ask for confirmation, access, correction, deletion, portability, information on sharing and withdrawal of consent, at no cost.",
+        "pt": "Meio para o titular pedir confirmação, acesso, correção, eliminação, portabilidade, informação sobre compartilhamento e revogação do consentimento, sem custo.",
+        "es": "Un medio para que el titular pida confirmación, acceso, corrección, eliminación, portabilidad, información sobre el uso compartido y revocación del consentimiento, sin costo."
+      }
+    },
+    {
+      "id": "encarregado-divulgado",
+      "norm": "lgpd",
+      "article": "art. 41, § 1º",
+      "applies_to": ["personal_data"],
+      "checked": "2026-12-18",
+      "title": {"en": "Data protection officer published", "pt": "Encarregado divulgado", "es": "Encargado divulgado"},
+      "on_site": {
+        "en": "Identity and contact of the data protection officer published clearly and objectively, preferably on the controller's website.",
+        "pt": "Identidade e contato do encarregado divulgados de forma clara e objetiva, preferencialmente no site do controlador.",
+        "es": "Identidad y contacto del encargado divulgados de forma clara y objetiva, preferentemente en el sitio del responsable."
+      }
+    },
+    {
+      "id": "dados-criancas",
+      "norm": "lgpd",
+      "article": "art. 14",
+      "applies_to": ["personal_data"],
+      "checked": "2026-12-18",
+      "title": {"en": "Children's data", "pt": "Dados de crianças", "es": "Datos de niños"},
+      "on_site": {
+        "en": "If the site collects children's data: specific, highlighted consent from a parent or guardian, and public information on the data collected, how it is used and how to exercise rights, in simple language.",
+        "pt": "Se o site coleta dado de criança: consentimento específico e em destaque de um dos pais ou responsável, e informação pública sobre os dados coletados, o uso e como exercer os direitos, em linguagem simples.",
+        "es": "Si el sitio recoge datos de niños: consentimiento específico y destacado de uno de los padres o responsable, e información pública sobre los datos recogidos, el uso y cómo ejercer los derechos, en lenguaje simple."
+      }
+    },
+    {
+      "id": "seguranca-dados",
+      "norm": "lgpd",
+      "article": "art. 46",
+      "applies_to": ["personal_data"],
+      "checked": "2026-12-18",
+      "title": {"en": "Security of personal data", "pt": "Segurança dos dados pessoais", "es": "Seguridad de los datos personales"},
+      "on_site": {
+        "en": "Technical and administrative measures that protect data from unauthorized access and accidental or unlawful loss: HTTPS, updated platform and plugins, restricted access to form submissions and backups.",
+        "pt": "Medidas técnicas e administrativas que protejam os dados de acesso não autorizado e de perda acidental ou ilícita: HTTPS, plataforma e plugins atualizados, acesso restrito aos envios de formulário e aos backups.",
+        "es": "Medidas técnicas y administrativas que protejan los datos de accesos no autorizados y de pérdidas accidentales o ilícitas: HTTPS, plataforma y plugins actualizados, acceso restringido a los envíos de formularios y a las copias de seguridad."
+      },
+      "caveat": {
+        "en": "The examples are this list's reading. The law does not list specific measures.",
+        "pt": "Os exemplos são leitura desta lista. A lei não lista medidas específicas.",
+        "es": "Los ejemplos son lectura de esta lista. La ley no enumera medidas específicas."
+      }
+    },
+    {
+      "id": "canal-pequeno-porte",
+      "norm": "anpd-res-2-2022",
+      "article": "art. 11",
+      "applies_to": ["personal_data"],
+      "checked": "2026-12-18",
+      "title": {"en": "Contact channel for small companies", "pt": "Canal do titular na pequena empresa", "es": "Canal del titular en la pequeña empresa"},
+      "on_site": {
+        "en": "A small agent that does not appoint a data protection officer must still offer a communication channel for data subjects (an e-mail or form in the privacy notice works). Appointing an officer counts as good practice.",
+        "pt": "O agente de pequeno porte que não indicar encarregado precisa disponibilizar canal de comunicação com o titular (um e-mail ou formulário no aviso de privacidade resolve). Indicar encarregado conta como boa prática.",
+        "es": "El agente de pequeño porte que no designe encargado debe ofrecer un canal de comunicación con el titular (un correo o formulario en el aviso de privacidad sirve). Designar encargado cuenta como buena práctica."
+      }
+    },
+    {
+      "id": "encarregado-destaque",
+      "norm": "anpd-res-18-2024",
+      "article": "arts. 8º e 9º",
+      "applies_to": ["personal_data"],
+      "checked": "2026-12-18",
+      "title": {"en": "Where and how to publish the officer", "pt": "Onde e como divulgar o encarregado", "es": "Dónde y cómo divulgar al encargado"},
+      "on_site": {
+        "en": "Identity and contact of the officer kept up to date, in a prominent, easy-to-access place on the website: full name (or company name and the responsible person's full name) and contact means that allow data subjects to exercise rights and the ANPD to reach the company.",
+        "pt": "Identidade e contato do encarregado atualizados, em local de destaque e de fácil acesso no site: nome completo (ou nome empresarial e nome completo do responsável) e meio de contato que permita ao titular exercer direitos e à ANPD falar com a empresa.",
+        "es": "Identidad y contacto del encargado actualizados, en un lugar destacado y de fácil acceso en el sitio: nombre completo (o razón social y nombre completo del responsable) y un medio de contacto que permita al titular ejercer sus derechos y a la ANPD comunicarse con la empresa."
+      }
+    },
+    {
+      "id": "banner-cookies-rejeitar",
+      "norm": "anpd-guia-cookies",
+      "article": "seção Banners de cookies",
+      "applies_to": ["personal_data"],
+      "checked": "2026-12-18",
+      "title": {"en": "Cookie banner with a reject button", "pt": "Banner de cookies com botão de rejeitar", "es": "Banner de cookies con botón de rechazar"},
+      "on_site": {
+        "en": "Banner with an easy-to-see button to reject all non-necessary cookies, at the first and second levels, and a link to manage preferences and exercise rights. Avoid a single accept button and avoid giving more emphasis to accepting.",
+        "pt": "Banner com botão de fácil visualização para rejeitar todos os cookies não necessários, no primeiro e no segundo nível, e link para gerenciar preferências e exercer direitos. Evitar botão único de aceite e destaque maior só para aceitar.",
+        "es": "Banner con un botón fácil de ver para rechazar todas las cookies no necesarias, en el primer y en el segundo nivel, y un enlace para gestionar preferencias y ejercer derechos. Evitar un único botón de aceptar y un mayor destaque solo para aceptar."
+      }
+    },
+    {
+      "id": "cookies-desativados-padrao",
+      "norm": "anpd-guia-cookies",
+      "article": "seção Banners de cookies",
+      "applies_to": ["personal_data"],
+      "checked": "2026-12-18",
+      "title": {"en": "Consent-based cookies off by default", "pt": "Cookies por consentimento desativados por padrão", "es": "Cookies por consentimiento desactivadas por defecto"},
+      "on_site": {
+        "en": "Cookies grouped by category, with the purpose of each, consent per purpose and consent-based cookies disabled by default. Strictly necessary cookies do not need consent.",
+        "pt": "Cookies classificados por categoria, com a finalidade de cada uma, consentimento por finalidade e cookies baseados em consentimento desativados por padrão. Cookies estritamente necessários dispensam consentimento.",
+        "es": "Cookies clasificadas por categoría, con la finalidad de cada una, consentimiento por finalidad y cookies basadas en consentimiento desactivadas por defecto. Las cookies estrictamente necesarias no requieren consentimiento."
+      }
+    },
+    {
+      "id": "politica-cookies",
+      "norm": "anpd-guia-cookies",
+      "article": "seção Política de cookies",
+      "applies_to": ["personal_data"],
+      "checked": "2026-12-18",
+      "title": {"en": "Cookie policy", "pt": "Política de cookies", "es": "Política de cookies"},
+      "on_site": {
+        "en": "Cookie information in Portuguese, with a way to withdraw consent. It can be a section of the privacy notice, a separate page or the banner itself: a separate page is one of the options, not a requirement.",
+        "pt": "Informação sobre cookies em português, com meio de revogar o consentimento. Pode ser seção do aviso de privacidade, página separada ou o próprio banner: página separada é uma das opções, não exigência.",
+        "es": "Información sobre cookies en portugués, con un medio para revocar el consentimiento. Puede ser una sección del aviso de privacidad, una página aparte o el propio banner: la página aparte es una de las opciones, no una exigencia."
+      }
+    },
+    {
+      "id": "acessibilidade-site",
+      "norm": "lbi",
+      "article": "art. 63, caput",
+      "applies_to": ["all_sites", "public_sector"],
+      "checked": "2026-12-18",
+      "title": {"en": "Accessible website", "pt": "Site acessível", "es": "Sitio accesible"},
+      "on_site": {
+        "en": "Information on the site accessible to persons with disabilities, following the best practices and guidelines adopted internationally: text alternatives for images, keyboard navigation, contrast, labeled forms and captions on videos.",
+        "pt": "Informações do site acessíveis à pessoa com deficiência, conforme as melhores práticas e diretrizes adotadas internacionalmente: texto alternativo em imagens, navegação por teclado, contraste, formulários rotulados e legenda em vídeos.",
+        "es": "Información del sitio accesible para personas con discapacidad, según las mejores prácticas y directrices adoptadas internacionalmente: texto alternativo en imágenes, navegación por teclado, contraste, formularios etiquetados y subtítulos en videos."
+      },
+      "caveat": {
+        "en": "The list of practices is this list's reading of the international guidelines (WCAG).",
+        "pt": "A lista de práticas é leitura desta lista sobre as diretrizes internacionais (WCAG).",
+        "es": "La lista de prácticas es lectura de esta lista sobre las directrices internacionales (WCAG)."
+      }
+    },
+    {
+      "id": "simbolo-acessibilidade",
+      "norm": "lbi",
+      "article": "art. 63, § 1º",
+      "applies_to": ["all_sites", "public_sector"],
+      "checked": "2026-12-18",
+      "title": {"en": "Accessibility symbol", "pt": "Símbolo de acessibilidade", "es": "Símbolo de accesibilidad"},
+      "on_site": {
+        "en": "Accessibility symbol in a prominent place, usually in the header or footer, linking to a page that describes the site's accessibility features.",
+        "pt": "Símbolo de acessibilidade em destaque, em geral no cabeçalho ou no rodapé, com link para uma página que descreva os recursos de acessibilidade do site.",
+        "es": "Símbolo de accesibilidad destacado, en general en el encabezado o en el pie, con enlace a una página que describa los recursos de accesibilidad del sitio."
+      },
+      "caveat": {
+        "en": "The law asks only for the symbol in a prominent place. The position and the linked page are this list's reading.",
+        "pt": "A lei pede só o símbolo em destaque. A posição e a página do link são leitura desta lista.",
+        "es": "La ley pide solo el símbolo destacado. La posición y la página del enlace son lectura de esta lista."
+      }
+    },
+    {
+      "id": "informacao-coleta-dados",
+      "norm": "marco-civil",
+      "article": "art. 7º, VIII, IX e XI",
+      "applies_to": ["personal_data", "online_service"],
+      "checked": "2026-12-18",
+      "title": {"en": "Clear data terms and highlighted consent", "pt": "Termos claros e consentimento destacado", "es": "Términos claros y consentimiento destacado"},
+      "on_site": {
+        "en": "Clear and complete information on how personal data is collected, used, stored and protected, use policies that are public and clear, and consent for data processing highlighted from the other contract clauses.",
+        "pt": "Informação clara e completa sobre coleta, uso, armazenamento e proteção dos dados pessoais, políticas de uso públicas e claras e consentimento sobre o tratamento de dados destacado das demais cláusulas.",
+        "es": "Información clara y completa sobre la recogida, el uso, el almacenamiento y la protección de los datos personales, políticas de uso públicas y claras y consentimiento sobre el tratamiento de datos destacado de las demás cláusulas."
+      }
+    },
+    {
+      "id": "guarda-registros-6-meses",
+      "norm": "marco-civil",
+      "article": "art. 15",
+      "applies_to": ["online_service"],
+      "checked": "2026-12-18",
+      "title": {"en": "Keep access logs for 6 months", "pt": "Guarda de registros de acesso por 6 meses", "es": "Guarda de registros de acceso por 6 meses"},
+      "on_site": {
+        "en": "Access logs of the application (IP address, date and time of access) kept for six months, confidential, in a controlled and secure environment. It is an infrastructure duty, not visible text: check the hosting and the platform's log retention.",
+        "pt": "Registros de acesso à aplicação (IP, data e hora) guardados por seis meses, sob sigilo, em ambiente controlado e de segurança. É obrigação de infraestrutura, não texto visível: conferir a retenção de logs da hospedagem e da plataforma.",
+        "es": "Registros de acceso a la aplicación (IP, fecha y hora) guardados durante seis meses, en secreto, en un entorno controlado y seguro. Es una obligación de infraestructura, no un texto visible: revisar la retención de registros del alojamiento y de la plataforma."
+      }
+    },
+    {
+      "id": "padroes-seguranca-divulgados",
+      "norm": "decreto-8771-2016",
+      "article": "arts. 13 e 16",
+      "applies_to": ["online_service"],
+      "checked": "2026-12-18",
+      "title": {"en": "Security standards for logs, published", "pt": "Padrões de segurança dos registros divulgados", "es": "Estándares de seguridad de los registros divulgados"},
+      "on_site": {
+        "en": "Strict access control, authentication, access inventory and encryption or equivalent for logs and personal data, and a clear description of those standards, preferably on the website, respecting business secrets.",
+        "pt": "Controle estrito de acesso, autenticação, inventário de acessos e criptografia ou equivalente para registros e dados pessoais, e descrição clara desses padrões, preferencialmente no site, respeitado o segredo empresarial.",
+        "es": "Control estricto de acceso, autenticación, inventario de accesos y cifrado o equivalente para registros y datos personales, y una descripción clara de esos estándares, preferentemente en el sitio, respetando el secreto empresarial."
+      }
+    },
+    {
+      "id": "sac-divulgado-site",
+      "norm": "decreto-13135-2026",
+      "article": "art. 9º, II",
+      "applies_to": ["regulated_sac"],
+      "checked": "2026-12-18",
+      "title": {"en": "SAC channels published on the site", "pt": "Canais do SAC divulgados no site", "es": "Canales del SAC divulgados en el sitio"},
+      "on_site": {
+        "en": "The SAC channels and the information needed to use them, published clearly on the website, apps and other digital means used to advertise, offer, sell or provide the service.",
+        "pt": "Os canais do SAC e as informações para usá-los divulgados de forma clara no site, nos aplicativos e nos demais meios digitais usados para divulgar, ofertar, contratar ou fornecer.",
+        "es": "Los canales del SAC y la información para usarlos divulgados de forma clara en el sitio, en las aplicaciones y en los demás medios digitales usados para divulgar, ofrecer, contratar o prestar el servicio."
+      }
+    },
+    {
+      "id": "sac-canal-eletronico",
+      "norm": "decreto-13135-2026",
+      "article": "arts. 10, 12 e 21",
+      "applies_to": ["regulated_sac"],
+      "checked": "2026-12-18",
+      "title": {"en": "24/7 electronic channel with human service", "pt": "Canal eletrônico 24 h com atendimento humano", "es": "Canal electrónico 24 h con atención humana"},
+      "on_site": {
+        "en": "At least one electronic channel, widely publicized, working 24 hours a day, 7 days a week, with real-time human service from 8 a.m. to 8 p.m. every day, accessible to persons with disabilities, and non-urgent requests answered within seven calendar days.",
+        "pt": "Ao menos um canal eletrônico amplamente divulgado, funcionando 24 horas por dia, sete dias por semana, com atendimento em tempo real por pessoa humana das 8h às 20h todos os dias, acessível à pessoa com deficiência, e demanda não urgente respondida em até sete dias corridos.",
+        "es": "Al menos un canal electrónico ampliamente divulgado, que funcione 24 horas al día, siete días a la semana, con atención en tiempo real por una persona de 8 a 20 h todos los días, accesible para personas con discapacidad, y solicitudes no urgentes respondidas en hasta siete días corridos."
+      }
+    },
+    {
+      "id": "lai-sitio-oficial",
+      "norm": "lai",
+      "article": "art. 8º, §§ 2º a 4º",
+      "applies_to": ["public_sector"],
+      "checked": "2026-12-18",
+      "title": {"en": "Transparency on official websites", "pt": "Transparência no sítio oficial", "es": "Transparencia en el sitio oficial"},
+      "on_site": {
+        "en": "Content search tool, reports in several formats including open ones, machine-readable access, the formats used, authenticity and integrity, updated information, contact instructions and accessibility for persons with disabilities.",
+        "pt": "Ferramenta de pesquisa de conteúdo, relatórios em diversos formatos, inclusive abertos, acesso automatizado legível por máquina, indicação dos formatos usados, autenticidade e integridade, informação atualizada, instruções de contato e acessibilidade para a pessoa com deficiência.",
+        "es": "Herramienta de búsqueda de contenido, informes en varios formatos, incluidos los abiertos, acceso automatizado legible por máquina, indicación de los formatos usados, autenticidad e integridad, información actualizada, instrucciones de contacto y accesibilidad para personas con discapacidad."
+      }
+    },
+    {
+      "id": "acessibilidade-administracao-publica",
+      "norm": "decreto-5296-2004",
+      "article": "art. 47",
+      "applies_to": ["public_sector"],
+      "checked": "2026-12-18",
+      "title": {"en": "Accessible public portals with the symbol", "pt": "Portal público acessível com o símbolo", "es": "Portal público accesible con el símbolo"},
+      "on_site": {
+        "en": "Accessibility on portals and websites of the public administration and the accessibility symbol on the entry pages.",
+        "pt": "Acessibilidade nos portais e sites da administração pública e símbolo de acessibilidade nas páginas de entrada.",
+        "es": "Accesibilidad en los portales y sitios de la administración pública y símbolo de accesibilidad en las páginas de entrada."
+      }
+    }
+  ],
+  "excluded": [
+    {
+      "name": "Decreto 11.034/2022 (SAC)",
+      "reason": {
+        "en": "Revoked by Decree 13,135/2026 (art. 24), which is in the list. Guides that still cite Decree 11,034 are out of date.",
+        "pt": "Revogado pelo Decreto 13.135/2026 (art. 24), que está na lista. Guias que ainda citam o Decreto 11.034 estão desatualizados.",
+        "es": "Derogado por el Decreto 13.135/2026 (art. 24), que está en la lista. Las guías que todavía citan el Decreto 11.034 están desactualizadas."
+      }
+    },
+    {
+      "name": "PL 3.514/2015 (CDC e comércio eletrônico)",
+      "reason": {
+        "en": "A bill, not a law. Its text is not in the consolidated Consumer Protection Code read on the check date.",
+        "pt": "É projeto de lei, não lei. O texto não consta no CDC compilado lido na data da conferência.",
+        "es": "Es un proyecto de ley, no una ley. El texto no consta en el Código consolidado leído en la fecha de la verificación."
+      }
+    },
+    {
+      "name": "CDC, art. 33",
+      "reason": {
+        "en": "Deals with sales by telephone and mail order and with paid telephone calls. It does not change what a website shows.",
+        "pt": "Trata de oferta por telefone e reembolso postal e de chamada telefônica onerosa. Não muda o que o site mostra.",
+        "es": "Trata de la oferta por teléfono y por correo y de las llamadas telefónicas pagadas. No cambia lo que muestra el sitio."
+      }
+    },
+    {
+      "name": "Lei 12.741/2012 (tributos ao consumidor)",
+      "reason": {
+        "en": "The approximate tax amount goes on the tax document (invoice) or on a panel in the store, not on a page of the website.",
+        "pt": "O valor aproximado dos tributos vai no documento fiscal ou em painel no estabelecimento, não em uma página do site.",
+        "es": "El valor aproximado de los impuestos va en el documento fiscal o en un panel en el establecimiento, no en una página del sitio."
+      }
+    },
+    {
+      "name": "Medida Provisória 1.393/2026",
+      "reason": {
+        "en": "Changes the fines of art. 57 of the Consumer Protection Code. It has no effect on what the site shows, and its status (converted into law or not) was not checked.",
+        "pt": "Altera as multas do art. 57 do CDC. Não tem efeito no que o site mostra, e a situação dela (convertida em lei ou não) não foi conferida.",
+        "es": "Cambia las multas del art. 57 del Código de Defensa del Consumidor. No tiene efecto en lo que muestra el sitio, y su situación (convertida en ley o no) no fue verificada."
+      }
+    },
+    {
+      "name": "eMAG (Modelo de Acessibilidade em Governo Eletrônico)",
+      "reason": {
+        "en": "Reference model for federal government sites. Its text and current version were not read in an official source on the check date.",
+        "pt": "Modelo de referência para sites do governo federal. O texto e a versão em vigor não foram lidos em fonte oficial na data da conferência.",
+        "es": "Modelo de referencia para sitios del gobierno federal. El texto y la versión vigente no se leyeron en una fuente oficial en la fecha de la verificación."
+      }
+    },
+    {
+      "name": "Lei 14.129/2021 (Governo Digital)",
+      "reason": {
+        "en": "The articles about public websites were not read in detail on the check date. Planned for a future version.",
+        "pt": "Os artigos sobre sites públicos não foram lidos em detalhe na data da conferência. Previsto para uma próxima versão.",
+        "es": "Los artículos sobre sitios públicos no se leyeron en detalle en la fecha de la verificación. Previsto para una próxima versión."
+      }
+    },
+    {
+      "name": "Leis estaduais e municipais",
+      "reason": {
+        "en": "Several states and cities have their own consumer and accessibility rules. This list covers only federal norms.",
+        "pt": "Vários estados e municípios têm regras próprias de consumo e de acessibilidade. Esta lista cobre só normas federais.",
+        "es": "Varios estados y municipios tienen reglas propias de consumo y de accesibilidad. Esta lista cubre solo normas federales."
+      }
+    },
+    {
+      "name": "Regras de setor (saúde, finanças, profissões regulamentadas)",
+      "reason": {
+        "en": "Sector rules (health surveillance, Central Bank, professional councils) add requirements on top of these. Advertising rules of professional councils are in the sister repository publicidade-profissoes-regulamentadas.",
+        "pt": "Regras setoriais (vigilância sanitária, Banco Central, conselhos profissionais) somam exigências a estas. As regras de publicidade dos conselhos profissionais estão no repositório irmão publicidade-profissoes-regulamentadas.",
+        "es": "Las reglas sectoriales (vigilancia sanitaria, Banco Central, consejos profesionales) suman exigencias a estas. Las reglas de publicidad de los consejos profesionales están en el repositorio hermano publicidade-profissoes-regulamentadas."
+      }
+    }
+  ]
+}

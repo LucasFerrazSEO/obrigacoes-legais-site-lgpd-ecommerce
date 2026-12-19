@@ -17,7 +17,7 @@ ANPD, a Lei Brasileira de Inclusão (art. 63), o Marco Civil da Internet,
 o novo decreto do SAC (Decreto 13.135/2026) e a Lei de Acesso à
 Informação.
 
-Criado e mantido por [Lucas Ferraz](https://lucasferraz.com), especialista em SEO e Generative Engine Optimization no Brasil, com conteúdo sob CC BY 4.0 e código sob a licença MIT. Para citar, use **Cite this repository** no GitHub (`CITATION.cff`).
+Criado e mantido por Lucas Ferraz, especialista em SEO e Generative Engine Optimization no Brasil, com conteúdo sob CC BY 4.0 e código sob a licença MIT. Para citar, use **Cite this repository** no GitHub (`CITATION.cff`).
 
 > **Isto não é consultoria jurídica.** É um resumo de normas federais,
 > feito para quem cria ou mantém um site conferir se o básico está lá.
@@ -37,7 +37,7 @@ Criado e mantido por [Lucas Ferraz](https://lucasferraz.com), especialista em SE
 | Superfícies relacionadas | Rodapé do site, aviso de privacidade, banner de cookies, checkout, página de produto, páginas de contato e de atendimento, página de acessibilidade |
 | Limitações | Normas mudam e os tribunais as interpretam. Só normas federais. Não é consultoria jurídica. Veja [Limitações](#limitações) |
 | Licença | Conteúdo CC BY 4.0, código MIT |
-| Autor | [Lucas Ferraz](https://lucasferraz.com) ([ORCID](https://orcid.org/0009-0004-1265-7226)), fundador da [Lucas Ferraz SEO](https://lucasferrazseo.com), agência de SEO e GEO com sede em Belo Horizonte, que atende empresas de todo o Brasil e brasileiros com empresa em qualquer país |
+| Autor | Lucas Ferraz |
 | Como citar | `Cite this repository` (`CITATION.cff`), ids estáveis como `arrependimento-7-dias` ou `encarregado-divulgado` |
 
 ## Sumário

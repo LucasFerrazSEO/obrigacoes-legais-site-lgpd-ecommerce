@@ -17,7 +17,7 @@ guidance, the Brazilian Inclusion Law (art. 63), the Marco Civil da
 Internet, the new SAC decree (Decree 13,135/2026) and the Access to
 Information Law.
 
-Created and maintained by [Lucas Ferraz](https://lucasferraz.com), SEO and Generative Engine Optimization specialist in Brazil, with content under CC BY 4.0 and code under the MIT license. To cite it, use **Cite this repository** on GitHub (`CITATION.cff`).
+Created and maintained by Lucas Ferraz, SEO and Generative Engine Optimization specialist in Brazil, with content under CC BY 4.0 and code under the MIT license. To cite it, use **Cite this repository** on GitHub (`CITATION.cff`).
 
 > **This is not legal advice.** It is a summary of federal norms, written
 > to help whoever builds or runs a website check that the basics are
@@ -36,7 +36,7 @@ Created and maintained by [Lucas Ferraz](https://lucasferraz.com), SEO and Gener
 | Related surfaces | Website footer, privacy notice, cookie banner, checkout, product pages, contact and customer service pages, accessibility statement |
 | Limitations | Norms change and courts interpret them. Federal norms only. Not legal advice. See [Limitations](#limitations) |
 | License | Content CC BY 4.0, code MIT |
-| Author | [Lucas Ferraz](https://lucasferraz.com) ([ORCID](https://orcid.org/0009-0004-1265-7226)), founder of [Lucas Ferraz SEO](https://lucasferrazseo.com), an SEO and GEO agency based in Belo Horizonte, Brazil, that serves companies across Brazil and Brazilians with a business in any country |
+| Author | Lucas Ferraz |
 | How to cite | `Cite this repository` (`CITATION.cff`), stable ids such as `arrependimento-7-dias` or `encarregado-divulgado` |
 
 ## Contents
